@@ -1,0 +1,363 @@
+
+/* =====================================================
+   RESPONSIVE DESIGN
+   ===================================================== */
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px) {
+
+    :root {
+        --section-space: 85px;
+    }
+
+    .nav-menu {
+        gap: 14px;
+    }
+
+    .nav-menu a {
+        font-size: 11px;
+    }
+
+    .nav-button {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+
+    .about-grid {
+        gap: 35px;
+    }
+
+    .about-text h3 {
+        font-size: 36px;
+    }
+
+    .stats-grid,
+    .rules-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .court-layout {
+        gap: 25px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* ================= SMALL TABLET ================= */
+
+@media (max-width: 768px) {
+
+    :root {
+        --section-space: 70px;
+    }
+
+    .container {
+        width: min(90%, 600px);
+    }
+
+    .nav-container {
+        min-height: 70px;
+    }
+
+    .nav-menu {
+        display: none;
+    }
+
+    .nav-button {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 700px;
+        height: 90vh;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 10vw, 72px);
+    }
+
+    .hero-content > p {
+        max-width: 470px;
+        font-size: 13px;
+    }
+
+    .hero-scroll {
+        margin-top: 50px;
+    }
+
+    .section-heading {
+        margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+        font-size: 48px;
+    }
+
+    .about-grid,
+    .court-layout,
+    .equipment-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image,
+    .about-image img {
+        min-height: 320px;
+        height: 320px;
+    }
+
+    .court-diagram {
+        min-height: 330px;
+    }
+
+    .court-placeholder {
+        min-height: 250px;
+    }
+
+    .rules-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .athlete-card img {
+        height: 250px;
+    }
+
+    .equipment-image img {
+        height: 300px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 480px) {
+
+    :root {
+        --section-space: 60px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .nav-container {
+        min-height: 65px;
+        gap: 8px;
+    }
+
+    .logo {
+        gap: 7px;
+        font-size: 10px;
+        letter-spacing: 0.5px;
+    }
+
+    .logo-mark {
+        width: 32px;
+        height: 32px;
+        font-size: 17px;
+    }
+
+    .nav-button {
+        padding: 9px 10px;
+        font-size: 8px;
+    }
+
+    .hero {
+        min-height: 690px;
+        height: 90vh;
+    }
+
+    .hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(5, 15, 30, 0.93),
+                rgba(5, 15, 30, 0.65)
+            ),
+            linear-gradient(
+                0deg,
+                rgba(5, 15, 30, 0.5),
+                transparent
+            );
+    }
+
+    .hero-content {
+        padding-top: 70px;
+    }
+
+    .hero-label {
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 12vw, 58px);
+        letter-spacing: -0.5px;
+    }
+
+    .hero-content > p {
+        margin-top: 20px;
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        margin-top: 25px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        min-height: 48px;
+        font-size: 11px;
+    }
+
+    .hero-scroll {
+        margin-top: 35px;
+        font-size: 9px;
+    }
+
+    .section-heading h2 {
+        font-size: 42px;
+    }
+
+    .section-heading > p {
+        font-size: 12px;
+    }
+
+    .about-text h3 {
+        font-size: 34px;
+    }
+
+    .about-text p {
+        font-size: 12px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 20px 15px;
+    }
+
+    .stat-card h3 {
+        font-size: 35px;
+    }
+
+    .stat-card p {
+        font-size: 10px;
+    }
+
+    .comparison-placeholder {
+        min-height: 300px;
+    }
+
+    .comparison-placeholder p {
+        font-size: 27px;
+    }
+
+    .rules-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rule-card {
+        min-height: auto;
+        padding: 23px;
+    }
+
+    .rule-card h3 {
+        margin-top: 15px;
+    }
+
+    .game-container {
+        padding: 25px 18px;
+    }
+
+    .game-preview h3 {
+        font-size: 31px;
+    }
+
+    .game-screen {
+        min-height: 180px;
+    }
+
+    .quiz-container {
+        padding: 28px 20px;
+    }
+
+    .quiz-placeholder h3 {
+        font-size: 31px;
+    }
+
+    .athlete-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .athlete-card img {
+        height: 230px;
+    }
+
+    .equipment-text h3 {
+        font-size: 35px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .gallery-grid img {
+        height: 145px;
+    }
+
+    .download-content h2 {
+        font-size: 46px;
+    }
+
+    .download-buttons {
+        flex-direction: column;
+    }
+
+    .download-buttons a {
+        width: 100%;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px 18px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-links h3 {
+        font-size: 19px;
+    }
+
+    .footer-links a {
+        font-size: 11px;
+    }
+
+    .footer-bottom p {
+        font-size: 9px;
+    }
+}

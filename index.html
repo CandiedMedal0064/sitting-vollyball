@@ -1,0 +1,652 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Kenali sitting volleyball melalui pengalaman edukasi interaktif, simulasi, dan eksplorasi aturan permainan.">
+
+    <title>Sitting Volleyball | Beyond The Game</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                <span class="logo-mark">SV</span>
+                <span>SITTING<span class="logo-accent">VOLLEYBALL</span></span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#comparison">Comparison</a>
+                <a href="#court">Explore Court</a>
+                <a href="#athletes">Athletes</a>
+                <a href="#about-us-modal" class="open-about-us-trigger">About Us</a>
+            </nav>
+
+            <a href="#quiz" class="nav-button">
+                Test Your Knowledge
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="home">
+
+            <video class="hero-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="assets/images/hero-poster.jpg">
+
+                <source src="assets/videos/hero-volleyball.mp4"
+                    type="video/mp4">
+
+                Browser kamu tidak mendukung video.
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="hero-label">
+                    DISCOVER THE WORLD OF SITTING VOLLEYBALL
+                </span>
+
+                <h1>
+                    BUKAN SEKADAR DUDUK.
+                    <span>INI TENTANG KECEPATAN, REFLEKS, DAN STRATEGI TANPA BATAS.</span>
+                </h1>
+
+                <p>
+                    Mengenal olahraga yang menggabungkan kecepatan,
+                    keterampilan, strategi, dan semangat inklusivitas
+                    melalui pengalaman interaktif.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#court" class="btn-primary">
+                        Eksplorasi Lapangan
+                    </a>
+
+                    <a href="#comparison" class="btn-secondary">
+                        Pelajari Permainan
+                    </a>
+                </div>
+
+                <div class="hero-scroll">
+                    SCROLL TO EXPLORE
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section class="about section-padding" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">01 — INTRODUCTION</span>
+
+                    <h2>
+                        WHAT IS
+                        <span>SITTING VOLLEYBALL?</span>
+                    </h2>
+
+                    <p>
+                        Sitting volleyball adalah olahraga bola voli
+                        yang dimainkan dalam posisi duduk di lantai.
+                        Permainan ini dirancang sebagai olahraga
+                        kompetitif yang inklusif dan membutuhkan
+                        koordinasi, kekuatan, kecepatan, serta kerja sama tim.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-image">
+                        <img
+                            src="assets/images/about-volleyball.jpg"
+                            alt="Pertandingan sitting volleyball">
+                    </div>
+
+                    <div class="about-text">
+
+                        <span class="section-label">
+                            MORE THAN A SPORT
+                        </span>
+
+                        <h3>
+                            Kekuatan bukan hanya tentang berdiri,
+                            tetapi tentang bagaimana kita bergerak.
+                        </h3>
+
+                        <p>
+                            Dalam sitting volleyball, pemain
+                            menggunakan kemampuan tubuh bagian atas
+                            untuk bergerak, bertahan, menyerang,
+                            dan mengatur strategi permainan.
+                        </p>
+
+                        <a href="#comparison" class="text-link">
+                            Explore the differences →
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= COMPARISON SECTION ================= -->
+        <section class="comparison section-padding" id="comparison">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-label">02 — GAME COMPARISON</span>
+                    <h2>ONE SPORT, <span>TWO FORMATS.</span></h2>
+                    <p>
+                        Bandingkan posisi bermain pada bola voli konvensional
+                        dan sitting volleyball. Geser kontrol untuk melihat
+                        perbedaan keduanya.
+                    </p>
+                </div>
+
+                <div class="comparison-slider">
+                    <div class="comparison-stage" id="comparisonStage">
+                        <div class="comparison-side conventional-side">
+                            <div class="comparison-header-box">
+                                <div class="comparison-label">VOLI NORMAL (FIVB)</div>
+                                <p class="comparison-subtitle">Permainan dilakukan dengan posisi berdiri dan melompat bebas.</p>
+                            </div>
+                            <div class="comparison-specs-grid">
+                                <div class="spec-item"><strong>Ukuran Lapangan:</strong> <span>18 m × 9 m</span></div>
+                                <div class="spec-item"><strong>Jarak Garis Serang:</strong> <span>3 m dari garis tengah</span></div>
+                                <div class="spec-item"><strong>Tinggi Net Putra:</strong> <span>2,43 m</span></div>
+                                <div class="spec-item"><strong>Tinggi Net Putri:</strong> <span>2,24 m</span></div>
+                                <div class="spec-item"><strong>Panjang Net:</strong> <span>9,5 – 10 m</span></div>
+                                <div class="spec-item"><strong>Kontak dengan Lantai:</strong> <span>Pemain berdiri di atas kaki; lompatan bebas dari lantai</span></div>
+                                <div class="spec-item"><strong>Blok Bola Servis:</strong> <span>Dilarang (servis tidak boleh langsung diblok)</span></div>
+                                <div class="spec-item"><strong>Pelintasan Garis Tengah:</strong> <span>Kaki tidak boleh sepenuhnya melewati garis tengah saat bermain</span></div>
+                                <div class="spec-item"><strong>Klasifikasi Pemain:</strong> <span>Terbuka tanpa klasifikasi disabilitas fisik</span></div>
+                            </div>
+                        </div>
+
+                        <div class="comparison-overlay" id="comparisonOverlay">
+                            <div class="comparison-side sitting-side">
+                                <div class="comparison-header-box">
+                                    <div class="comparison-label">VOLI DUDUK (WORLD PARAVOLLEY)</div>
+                                    <p class="comparison-subtitle">Permainan dilakukan dengan posisi duduk dan kontak tubuh di lantai.</p>
+                                </div>
+                                <div class="comparison-specs-grid">
+                                    <div class="spec-item"><strong>Ukuran Lapangan:</strong> <span>10 m × 6 m</span></div>
+                                    <div class="spec-item"><strong>Jarak Garis Serang:</strong> <span>2 m dari garis tengah</span></div>
+                                    <div class="spec-item"><strong>Tinggi Net Putra:</strong> <span>1,15 m</span></div>
+                                    <div class="spec-item"><strong>Tinggi Net Putri:</strong> <span>1,05 m</span></div>
+                                    <div class="spec-item"><strong>Panjang Net:</strong> <span>6,5 – 7 m</span></div>
+                                    <div class="spec-item"><strong>Kontak dengan Lantai:</strong> <span>Bagian tubuh dari bokong hingga bahu harus menyentuh lantai saat memainkan bola</span></div>
+                                    <div class="spec-item"><strong>Blok Bola Servis:</strong> <span>Diperbolehkan oleh pemain barisan depan</span></div>
+                                    <div class="spec-item"><strong>Pelintasan Garis Tengah:</strong> <span>Kaki dan tungkai boleh melewati garis tengah selama tidak mengganggu lawan</span></div>
+                                    <div class="spec-item"><strong>Klasifikasi Pemain:</strong> <span>Menggunakan klasifikasi disabilitas fisik (VS1 dan VS2) dalam ajang resmi</span></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comparison-divider" id="comparisonDivider"></div>
+                    </div>
+
+                    <label class="slider-control" for="comparisonRange">
+                        Geser ke kanan atau kiri untuk membandingkan detail spesifikasi kedua permainan
+                    </label>
+                    <input type="range" id="comparisonRange" min="0" max="100"
+                        value="50" aria-label="Bandingkan voli normal (FIVB) dan voli duduk (World ParaVolley)">
+                    <div class="comparison-legend">
+                        <span>← Voli Normal (FIVB)</span>
+                        <span>Voli Duduk (World ParaVolley) →</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= COURT SECTION ================= -->
+        <section class="court-section section-padding" id="court">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">03 — EXPLORE THE COURT</span>
+
+                    <h2>
+                        KNOW THE
+                        <span>PLAYING FIELD.</span>
+                    </h2>
+
+                    <p>
+                        Kenali bagian-bagian lapangan dan aturan
+                        khusus sitting volleyball melalui diagram interaktif.
+                    </p>
+                </div>
+
+                <div class="court-layout">
+
+                    <div class="court-diagram">
+                        <div class="court-visual" role="group" aria-label="Diagram lapangan sitting volleyball">
+                            <div class="court-half court-left"></div>
+                            <div class="court-half court-right"></div>
+                            <div class="court-center-net" aria-hidden="true"></div>
+                            <div class="court-center-line" aria-hidden="true"></div>
+                            <span class="court-zone-label court-zone-left">AREA TIM A</span>
+                            <span class="court-zone-label court-zone-right">AREA TIM B</span>
+                            <button class="court-hotspot hotspot-area" type="button" data-info="area"
+                                aria-label="Informasi area permainan">Area</button>
+                            <button class="court-hotspot hotspot-center" type="button" data-info="center"
+                                aria-label="Informasi garis tengah">Garis tengah</button>
+                            <button class="court-hotspot hotspot-net" type="button" data-info="net"
+                                aria-label="Informasi net">Net</button>
+                            <button class="court-hotspot hotspot-size" type="button" data-info="size"
+                                aria-label="Informasi ukuran lapangan">Ukuran</button>
+                        </div>
+                        <p class="court-instruction">Pilih label pada diagram untuk melihat keterangannya.</p>
+                    </div>
+
+                    <div class="court-information">
+
+                        <span class="section-label">
+                            COURT INFORMATION
+                        </span>
+
+                        <h3>Explore Every Detail</h3>
+
+                        <p>
+                            Klik bagian lapangan untuk memahami
+                            fungsi garis, net, dan aturan permainan.
+                        </p>
+
+                        <div class="court-info-box" id="courtInfo">
+                            <p>
+                                Pilih salah satu bagian lapangan
+                                untuk melihat penjelasan.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= RULES SECTION ================= -->
+        <section class="rules section-padding" id="aturan">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">04 — GAME RULES</span>
+
+                    <h2>
+                        UNDERSTAND
+                        <span>THE RULES.</span>
+                    </h2>
+
+                    <p>
+                        Pelajari ketentuan dasar yang membedakan
+                        sitting volleyball dengan permainan bola voli biasa.
+                    </p>
+                </div>
+
+                <div class="rules-grid">
+
+                    <article class="rule-card">
+                        <span class="rule-number">01</span>
+                        <h3>Playing Position</h3>
+                        <p>
+                            Pemain memainkan bola dalam posisi duduk
+                            dengan ketentuan kontak tubuh sesuai
+                            peraturan permainan.
+                        </p>
+                    </article>
+
+                    <article class="rule-card">
+                        <span class="rule-number">02</span>
+                        <h3>Net Height</h3>
+                        <p>
+                            Tinggi net putra adalah 1,15 meter,
+                            sedangkan tinggi net putri adalah 1,05 meter.
+                        </p>
+                    </article>
+
+                    <article class="rule-card">
+                        <span class="rule-number">03</span>
+                        <h3>Blocking</h3>
+                        <p>
+                            Pemain diperbolehkan melakukan blok
+                            terhadap servis lawan.
+                        </p>
+                    </article>
+
+                    <article class="rule-card">
+                        <span class="rule-number">04</span>
+                        <h3>Team Composition</h3>
+                        <p>
+                            Setiap tim terdiri dari enam pemain
+                            yang berada di lapangan selama permainan.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= QUIZ SECTION ================= -->
+        <section class="quiz-section section-padding" id="quiz">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label"></span>
+
+                    <h2>
+                        KNOWLEDGE
+                        <span>TEST</span>
+                    </h2>
+
+                    <p>
+                        Uji pemahamanmu mengenai aturan sitting volleyball
+                        melalui kuis singkat.
+                    </p>
+                </div>
+
+                <div class="quiz-container">
+  <div class="quiz-progress">
+    <span id="quizProgress">Pertanyaan 1 dari 3</span>
+    <div class="quiz-progress-track">
+      <div id="quizProgressBar"></div>
+    </div>
+  </div>
+
+  <div id="quizContent">
+    <h3 id="quizQuestion">Pertanyaan akan muncul di sini.</h3>
+    <div id="quizOptions" class="quiz-options"></div>
+    <p id="quizFeedback" aria-live="polite"></p>
+
+    <button id="nextQuestion" class="btn btn-primary" type="button" hidden>
+      Pertanyaan Berikutnya
+    </button>
+  </div>
+
+  <div id="quizResult" class="quiz-result" hidden>
+    <h3>Kuis Selesai!</h3>
+    <p id="quizFinalScore"></p>
+    <p id="quizFinalMessage"></p>
+    <button id="restartQuiz" class="btn btn-primary" type="button">
+      Ulangi Kuis
+    </button>
+  </div>
+</div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= ATHLETES SECTION ================= -->
+        <section class="athletes section-padding" id="athletes">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">06 — HUMAN STORIES</span>
+
+                    <h2>
+                        BEHIND EVERY
+                        <span>ATHLETE.</span>
+                    </h2>
+
+                    <p>
+                        Mengenal atlet, perjalanan, prestasi,
+                        dan semangat yang membangun dunia sitting volleyball.
+                    </p>
+                </div>
+
+                <div class="athlete-grid">
+
+                    <a href="https://share.google/FHPMzSCyRkOIq2YWZ" target="_blank" rel="noopener noreferrer" class="athlete-card athlete-card-link">
+                        <img
+                            src="assets/images/athlete-1.jpg"
+                            alt="Atlet sitting volleyball pertama">
+
+                        <div class="athlete-info">
+                            <h3>International Athletes <span class="external-arrow">↗</span></h3>
+                            <p>
+                                Kisah atlet sitting volleyball
+                                di tingkat internasional.
+                            </p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.kemenpora.go.id/detail/2379/sesuai-target-tim-voli-duduk-putri-indonesia-raih-medali-emas-asean-para-games-solo-2022" target="_blank" rel="noopener noreferrer" class="athlete-card athlete-card-link">
+                        <img
+                            src="assets/images/athlete-2.jpg"
+                            alt="Atlet sitting volleyball Indonesia">
+
+                        <div class="athlete-info">
+                            <h3>Indonesian Athletes <span class="external-arrow">↗</span></h3>
+                            <p>
+                                Mengenal perjuangan dan prestasi
+                                atlet Indonesia.
+                            </p>
+                        </div>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= EQUIPMENT SECTION ================= -->
+        <section class="equipment section-padding" id="equipment">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">07 — PLAYER EQUIPMENT</span>
+
+                    <h2>
+                        PROTECTION
+                        <span>MEETS PERFORMANCE.</span>
+                    </h2>
+
+                    <p>
+                        Kenali perlengkapan yang membantu pemain
+                        menjaga kenyamanan dan mengurangi risiko cedera.
+                    </p>
+                </div>
+
+                <div class="equipment-content">
+
+                    <div class="equipment-image">
+                        <img
+                            src="assets/images/protective-gear.jpg"
+                            alt="Perlengkapan pelindung atlet">
+                    </div>
+
+                    <div class="equipment-text">
+                        <h3>Protective Gear</h3>
+
+                        <p>
+                            Pelindung siku, pelindung lutut,
+                            dan pakaian olahraga yang sesuai
+                            dapat membantu melindungi tubuh
+                            saat melakukan gerakan di lantai.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= GALLERY SECTION ================= -->
+        <section class="gallery section-padding" id="gallery">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-label">08 — MOMENTS</span>
+
+                    <h2>
+                        THE GAME
+                        <span>IN ACTION.</span>
+                    </h2>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <img src="assets/images/gallery-1.jpg"
+                        alt="Pertandingan sitting volleyball 1">
+
+                    <img src="assets/images/gallery-2.jpg"
+                        alt="Pertandingan sitting volleyball 2">
+
+                    <img src="assets/images/gallery-3.jpg"
+                        alt="Pertandingan sitting volleyball 3">
+
+                    <img src="assets/images/gallery-4.jpg"
+                        alt="Pertandingan sitting volleyball 4">
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-mark">SV</span>
+                    SITTING VOLLEYBALL
+                </a>
+
+                <p>
+                    Discover the game. Understand the rules.
+                    Celebrate inclusivity.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#about">About</a>
+                <a href="#comparison">Comparison</a>
+                <a href="#court">Court</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Learning</h3>
+                <a href="#aturan">Rules</a>
+                <a href="#athletes">Athletes</a>
+                <a href="#equipment">Equipment</a>
+                <a href="#download">Downloads</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>About Us</h3>
+                <a href="#about-us-modal" class="open-about-us-trigger">Profil Kelompok & Anggota</a>
+                <button type="button" class="footer-team-btn open-about-us-trigger">
+                    Click Here
+                </button>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 Sitting Volleyball — Educational Website.
+            </p>
+        </div>
+
+    </footer>
+
+    <!-- ================= ABOUT US MODAL (KELOMPOK) ================= -->
+    <div class="about-us-modal" id="aboutUsModal" role="dialog" aria-modal="true" aria-labelledby="aboutUsModalTitle" hidden>
+        <div class="about-us-backdrop" id="aboutUsBackdrop"></div>
+        <div class="about-us-dialog">
+            <button type="button" class="about-us-close" id="closeAboutUsModal" aria-label="Tutup informasi kelompok">&times;</button>
+            <span class="section-label">TEAM PROFILE</span>
+            <h2 id="aboutUsModalTitle">ABOUT <span>US.</span></h2>
+            
+            <div class="group-title-box">
+                <h3>Kelompok Sitting Volleyball</h3>
+            </div>
+
+            <div class="team-list-wrapper">
+                <h4>Daftar Anggota Kelompok</h4>
+                <ul class="team-member-list">
+                    <li>
+                        <span class="member-num">01</span>
+                        <div class="member-detail">
+                            <strong>Jihan Salsabila</strong>
+                            <span>NIM: 25060230086</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="member-num">02</span>
+                        <div class="member-detail">
+                            <strong>Raden Ramajaya</strong>
+                            <span>NIM: 25060230099</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="member-num">03</span>
+                        <div class="member-detail">
+                            <strong>Tori Satrio Yuhendra</strong>
+                            <span>NIM: 25060230165</span>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="member-num">04</span>
+                        <div class="member-detail">
+                            <strong>Hanif Ahmad Firjanto</strong>
+                            <span>NIM: 25060230302</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js" defer></script>
+    <script src="js/counter.js" defer></script>
+    <script src="js/comparison.js" defer></script>
+    <script src="js/court.js" defer></script>
+    <script src="js/quiz.js" defer></script>
+
+</body>
+</html>
